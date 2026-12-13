@@ -2,9 +2,22 @@
 
 A Home Assistant panel for viewing, creating and copying the weekly heating schedules stored on **SONOFF TRV-ZBT** and compatible models connected through **ZHA**.
 
-> **Not for TRVZB.** This integration is not intended for, and has not been tested with, the standard SONOFF **TRVZB** valve.
+> **Not for TRVZB!** This integration is not intended for, and has not been tested with, the older SONOFF **TRVZB** valve.
 
-> Development version.
+## Scope and Design Philosophy
+
+This integration is exclusively a schedule management tool. It allows users to view, create, edit and copy weekly heating schedules stored directly on supported SONOFF thermostats.
+
+**It does not implement heating control or scheduling logic.** It does not act as an external scheduler, periodically send temperature setpoints, control valve operation or run heating automations.
+
+All schedule execution and temperature regulation are handled autonomously by the thermostat's own firmware:
+
+- The thermostat stores and executes its weekly schedules locally.
+- The thermostat determines the target temperature according to the active schedule.
+- Its internal control logic manages valve operation and temperature regulation.
+- Home Assistant only interacts with the thermostat when a user accesses or modifies schedule data.
+
+Once a schedule has been saved, its execution does not depend on Home Assistant being available. The integration deliberately focuses on schedule management rather than duplicating functionality already implemented by the thermostat.
 
 ## Requirements
 
