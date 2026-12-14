@@ -2,7 +2,7 @@
 
 A Home Assistant panel for viewing, creating and copying the weekly heating schedules stored on **SONOFF TRV-ZBT** and compatible models connected through **ZHA**.
 
-> **Not for TRVZB!** This integration is not intended for, and has not been tested with, the older SONOFF **TRVZB** valve.
+> **Not for TRVZB!** This integration is not intended for, and has not been tested with, the older SONOFF **TRVZB** device.
 
 ## Scope and Design Philosophy
 
